@@ -1,1 +1,1 @@
-Welcome to the IS2 wiki!
+[Milestone #5 e #6](https://github.com/francesco-vaccari/IS2/wiki/Milestone-%235-e-%236)
