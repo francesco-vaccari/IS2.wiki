@@ -5,6 +5,7 @@
 
 ### Sezione Introduttiva
 * Massimo Maffezzoli 204810 [maxialbero](https://github.com/maxialbero)
+* Framcesco Vaccari 202318 [francesco-vaccari](https://github.com/francesco-vaccari)
 * Project idea
 * Links
   * Github repository (eventuali link ad altri repo, es: UI)
