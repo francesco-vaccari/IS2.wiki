@@ -4,7 +4,7 @@
 **Deadline 23 Maggio (Milestone #5)**
 
 ### Sezione Introduttiva
-* Team Members (nome, cognome, matricola, account github)
+* Massimo Maffezzoli 204810 [maxialbero](https://github.com/maxialbero)
 * Project idea
 * Links
   * Github repository (eventuali link ad altri repo, es: UI)
