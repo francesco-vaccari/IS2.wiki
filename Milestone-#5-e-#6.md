@@ -4,8 +4,9 @@
 **Deadline 23 Maggio (Milestone #5)**
 
 ### Sezione Introduttiva
-* Massimo Maffezzoli 204810 [maxialbero](https://github.com/maxialbero)
-* Framcesco Vaccari 202318 [francesco-vaccari](https://github.com/francesco-vaccari)
+** Massimo Maffezzoli 204810 [maxialbero](https://github.com/maxialbero)
+** Framcesco Vaccari 202318 [francesco-vaccari](https://github.com/francesco-vaccari)
+** Davide Caramori 
 * Project idea
 * Links
   * Github repository (eventuali link ad altri repo, es: UI)
