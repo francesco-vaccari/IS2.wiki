@@ -29,7 +29,8 @@ tabella e burndown chart)
 backlog)
 * Sprint retrospective (Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione
 di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
-Deadline 7 Giugno (Milestone #6)
+
+# Deadline 7 Giugno (Milestone #6)
 
 ### Sezione Sprint #2
 * Goal (Inserire breve descrizione del goal dello sprint)
